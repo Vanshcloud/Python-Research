@@ -1,0 +1,15 @@
+walk:
+  type: node2vec          # second-order biased walk, exact rejection sampling
+  p: 1.0
+  q: 1.0
+  num_walks: 10           # r
+  walk_length: 80         # l
+skipgram:
+  dim: 128                # d
+  window: 10              # k
+  epochs: 1
+  negative: 5
+  hs: 0
+  sample: 0.001
+  alpha: 0.025
+  min_alpha: 0.0001

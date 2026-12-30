@@ -1,0 +1,12 @@
+# Timing probe for link prediction at the full per-run configuration (1 seed). For cost estimation only; NOT results.
+name: probe_lp
+kind: link_prediction
+datasets: [blogcatalog, ppi]
+seeds_n: 1
+methods:
+  - {id: heuristics, base: heuristics}
+  - {id: spectral, base: spectral}
+  - {id: line, base: line}
+  - {id: deepwalk, base: deepwalk}
+  - {id: node2vec_p1_q1, base: node2vec}
+  - {id: node2vec_selected, base: node2vec, select: {p: [1, 4], q: [1]}}

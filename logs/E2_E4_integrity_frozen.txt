@@ -1,0 +1,43 @@
+# E2–E4 integrity status — FROZEN 2026-09-30T19:57:31Z (user-approved; do not rerun or modify)
+# Code fingerprint of E2–E4 runs: c735e319e490acca
+
+## dimension
+experiment_run_id: dimension_2026-09-30T140708Z_53e0f2
+jobs: 100 logged / 100 expected; failed: 0
+raw rows: 200 / expected 200; unique run_ids: 100; split files: 20
+summed job time: 1.90 CPU-h; longest job: 3.7 min
+INTEGRITY: OK
+
+## robustness
+experiment_run_id: robustness_2026-09-30T142227Z_9aee43
+jobs: 770 logged / 770 expected; failed: 0
+raw rows: 1540 / expected 1540; unique run_ids: 770; split files: 20
+summed job time: 20.99 CPU-h; longest job: 6.5 min
+aliases: [('ppi', 'node2vec_locked')] -> canonical rows carry also_reported_as: True
+INTEGRITY: OK
+
+## link_prediction_main
+experiment_run_id: link_prediction_main_2026-09-30T184351Z_22e831
+jobs: 120 / 120; test rows: 960 / 960; selection rows: 1000; splits re-verified: 20
+summed job time: 8.49 CPU-h
+INTEGRITY + LEAKAGE: OK
+
+## clean reuse (E3 level-0 vs E1)
+180 clean rows, 180 matched in E1, 0 mismatches
+
+## sha256 of preserved files
+beb2ba54cc3632cfba02014cb515a783d695d1ecc710ef2c2f75eccfe277feeb  results/raw/dimension.csv
+ef02bd24fa4117ce530c7eac2013147604b282ec7a701d65fa182fe63fb7ff79  results/raw/robustness.csv
+07e0c3de20926dbc3e7fee9b6cf7787f709b2fed0217db366fbb4297edb5583a  results/raw/link_prediction_main.csv
+2f52fb34088efa5a51c4ac86e1481de84c7d2ffac260a6e2d7af97e50ccb4f2d  results/aggregated/dimension_aliases.csv
+61375b3d5f1a00abf0a70a93c44c02893c755ccbbcfdc6ad1eac9bcef79b92a8  results/aggregated/dimension_summary.csv
+5c842581c4fc72126fc0990e7cc6e045ff0e20e37ae9bf649807f7f3e77198ab  results/aggregated/robustness_aliases.csv
+b1810caba335c7653b68908b9d6b1308570b5f47ef728ce51bd8e5c63fdcd7a0  results/aggregated/robustness_gcn_convergence.csv
+d440a9842a266337275a83722d6b21a638d4b6e0771f441e98dadcf4fc808d61  results/aggregated/robustness_summary.csv
+1cb46cac80a276de45e4689a33af097a7e0fa94129e03207afe527b9cb3a9156  results/aggregated/link_prediction_main_summary.csv
+1773c9f542b2fec5e543b3b0653161f8c1630ed2e7b215aa0f0fc557d1b068f8  results/statistics/dimension_paired_tests.csv
+3f3b32fd3205fae472da60c80b1ab9c978a9f70e3c5a1945293cc7e050df17ab  results/statistics/dimension_sanity.txt
+6d4ec7cdb326c1fc63274cb3f3aa857ca967f54c9459a6b4bb12b6c5c0d3c803  results/statistics/robustness_paired_tests.csv
+3f3b32fd3205fae472da60c80b1ab9c978a9f70e3c5a1945293cc7e050df17ab  results/statistics/robustness_sanity.txt
+042c5f805419a441608cad220768268c1c56a556a7ea4b0adf2dcfd59edc054a  results/statistics/link_prediction_main_paired_tests.csv
+3f3b32fd3205fae472da60c80b1ab9c978a9f70e3c5a1945293cc7e050df17ab  results/statistics/link_prediction_main_sanity.txt

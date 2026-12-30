@@ -1,0 +1,12 @@
+# Link-prediction pipeline check incl. nested (p, q) selection on validation edges. Numbers are NOT results.
+name: smoke_lp
+kind: link_prediction
+datasets: [ppi]
+seeds_n: 2
+methods:
+  - {id: heuristics, base: heuristics}
+  - {id: spectral, base: spectral, overrides: {dim: 32}}
+  - {id: line, base: line, overrides: {dim: 32, samples_per_order: 2000000}}
+  - {id: deepwalk, base: deepwalk, overrides: {walk: {num_walks: 2, walk_length: 20}, skipgram: {dim: 32}}}
+  - {id: node2vec_p1_q1, base: node2vec, overrides: {walk: {num_walks: 2, walk_length: 20}, skipgram: {dim: 32}}}
+  - {id: node2vec_selected, base: node2vec, select: {p: [0.25, 4], q: [1]}, overrides: {walk: {num_walks: 2, walk_length: 20}, skipgram: {dim: 32}}}

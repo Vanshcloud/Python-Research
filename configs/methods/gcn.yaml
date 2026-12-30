@@ -1,0 +1,9 @@
+features: identity   # identity | degree_bins (one-hot floor(log2(degree)))
+max_epochs: 1000     # raised from 500: BlogCatalog validation F1 still improving at the cap (probe, D-15)
+min_epochs: 100      # no early stopping before this epoch (validation curves plateau ~50 epochs first; plan D-15)
+patience: 50         # early stopping on validation Macro-F1 (top-k)
+lr: 0.01
+dropout: 0.5
+grid:                # selected on validation data only
+  hidden: [128]
+  weight_decay: [0.0, 0.00005, 0.0005]

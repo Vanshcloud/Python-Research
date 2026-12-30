@@ -1,0 +1,64 @@
+experiment_run_id: link_prediction_main_2026-09-30T184351Z_22e831
+jobs: 120 / 120; test rows: 960 / 960; selection rows: 1000; splits re-verified: 20
+summed job time: 8.49 CPU-h
+PROBLEMS:
+  - blogcatalog seed 0: validation negatives contain full-graph edges
+  - blogcatalog seed 0: validation negatives contain held-out test positives
+  - blogcatalog seed 0: validation negatives overlap final test negatives
+  - blogcatalog seed 1: validation negatives contain full-graph edges
+  - blogcatalog seed 1: validation negatives contain held-out test positives
+  - blogcatalog seed 1: validation negatives overlap final test negatives
+  - blogcatalog seed 2: validation negatives contain full-graph edges
+  - blogcatalog seed 2: validation negatives contain held-out test positives
+  - blogcatalog seed 2: validation negatives overlap final test negatives
+  - blogcatalog seed 3: validation negatives contain full-graph edges
+  - blogcatalog seed 3: validation negatives contain held-out test positives
+  - blogcatalog seed 3: validation negatives overlap final test negatives
+  - blogcatalog seed 4: validation negatives contain full-graph edges
+  - blogcatalog seed 4: validation negatives contain held-out test positives
+  - blogcatalog seed 4: validation negatives overlap final test negatives
+  - blogcatalog seed 5: validation negatives contain full-graph edges
+  - blogcatalog seed 5: validation negatives contain held-out test positives
+  - blogcatalog seed 5: validation negatives overlap final test negatives
+  - blogcatalog seed 6: validation negatives contain full-graph edges
+  - blogcatalog seed 6: validation negatives contain held-out test positives
+  - blogcatalog seed 6: validation negatives overlap final test negatives
+  - blogcatalog seed 7: validation negatives contain full-graph edges
+  - blogcatalog seed 7: validation negatives contain held-out test positives
+  - blogcatalog seed 7: validation negatives overlap final test negatives
+  - blogcatalog seed 8: validation negatives contain full-graph edges
+  - blogcatalog seed 8: validation negatives contain held-out test positives
+  - blogcatalog seed 8: validation negatives overlap final test negatives
+  - blogcatalog seed 9: validation negatives contain full-graph edges
+  - blogcatalog seed 9: validation negatives contain held-out test positives
+  - blogcatalog seed 9: validation negatives overlap final test negatives
+  - ppi seed 0: validation negatives contain full-graph edges
+  - ppi seed 0: validation negatives contain held-out test positives
+  - ppi seed 0: validation negatives overlap final test negatives
+  - ppi seed 1: validation negatives contain full-graph edges
+  - ppi seed 1: validation negatives contain held-out test positives
+  - ppi seed 1: validation negatives overlap final test negatives
+  - ppi seed 2: validation negatives contain full-graph edges
+  - ppi seed 2: validation negatives contain held-out test positives
+  - ppi seed 2: validation negatives overlap final test negatives
+  - ppi seed 3: validation negatives contain full-graph edges
+  - ppi seed 3: validation negatives contain held-out test positives
+  - ppi seed 3: validation negatives overlap final test negatives
+  - ppi seed 4: validation negatives contain full-graph edges
+  - ppi seed 4: validation negatives contain held-out test positives
+  - ppi seed 4: validation negatives overlap final test negatives
+  - ppi seed 5: validation negatives contain full-graph edges
+  - ppi seed 5: validation negatives contain held-out test positives
+  - ppi seed 5: validation negatives overlap final test negatives
+  - ppi seed 6: validation negatives contain full-graph edges
+  - ppi seed 6: validation negatives contain held-out test positives
+  - ppi seed 6: validation negatives overlap final test negatives
+  - ppi seed 7: validation negatives contain full-graph edges
+  - ppi seed 7: validation negatives contain held-out test positives
+  - ppi seed 7: validation negatives overlap final test negatives
+  - ppi seed 8: validation negatives contain full-graph edges
+  - ppi seed 8: validation negatives contain held-out test positives
+  - ppi seed 8: validation negatives overlap final test negatives
+  - ppi seed 9: validation negatives contain full-graph edges
+  - ppi seed 9: validation negatives contain held-out test positives
+  - ppi seed 9: validation negatives overlap final test negatives

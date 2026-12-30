@@ -1,0 +1,9 @@
+# E4 post-hoc correction (EXPERIMENT_PROTOCOL_FROZEN.md section 15, entry M1): re-run ONLY the validation-selected
+# node2vec arm after fixing the inner-split negative sampler (validation negatives = true non-edges of the FULL graph,
+# disjoint from the outer test negatives). Everything else is identical to link_prediction_main.yaml: datasets,
+# seeds, outer splits/test sets, (p, q) grid, embedding configuration, operators, classifier, metrics.
+name: link_prediction_tuned_corrected
+kind: link_prediction
+datasets: [blogcatalog, ppi]
+methods:
+  - {id: node2vec_selected, base: node2vec, select: {p: [0.25, 0.5, 1, 2, 4], q: [0.25, 0.5, 1, 2, 4]}}

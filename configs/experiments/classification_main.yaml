@@ -1,0 +1,17 @@
+# E1: main node-classification matrix. Also yields the node2vec p=q=1 control (grid member), the p-q
+# sensitivity grid (test scores of all 25 members), validation-selected node2vec (scripts/select_node2vec.py),
+# the GCN extension (two feature conditions, reported separately) and the PPI all-nodes sensitivity.
+name: classification_main
+kind: classification
+datasets: [blogcatalog, ppi]
+methods:
+  - {id: deepwalk, base: deepwalk}
+  - {id: node2vec_grid, base: node2vec, grid: {p: [0.25, 0.5, 1, 2, 4], q: [0.25, 0.5, 1, 2, 4]}}
+  - {id: line, base: line}
+  - {id: spectral, base: spectral}                                                   # Spectral-Normalised (M5)
+  - {id: spectral_unnormalized, base: spectral, overrides: {row_normalize: false}}   # Spectral-Original (S1, fidelity arm)
+  # LINE-Original (S7, fidelity arm): [4] Sec. 4.2 equal-sample rule, K = r*l*|V| samples run for k = 10 epochs,
+  # split equally over the two orders -> K*k/2 per order (BlogCatalog 10*80*10312*10/2, PPI 10*80*3890*10/2)
+  - {id: line_original, base: line, dataset_overrides: {blogcatalog: {samples_per_order: 41248000}, ppi: {samples_per_order: 15560000}}}
+  - {id: gcn_identity, base: gcn, overrides: {features: identity}}
+  - {id: gcn_degree, base: gcn, overrides: {features: degree_bins}}

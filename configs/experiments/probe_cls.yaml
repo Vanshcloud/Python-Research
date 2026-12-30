@@ -1,0 +1,12 @@
+# Timing probe at the full per-run configuration (1 seed, 3 fractions). For cost estimation only; NOT results.
+name: probe_cls
+kind: classification
+datasets: [blogcatalog, ppi]
+seeds_n: 1
+train_fractions: [0.1, 0.5, 0.9]
+classification_overrides: {node_sets: [eligible]}
+methods:
+  - {id: line, base: line}
+  - {id: spectral, base: spectral}
+  - {id: gcn_identity, base: gcn, overrides: {features: identity}}
+  - {id: gcn_degree, base: gcn, overrides: {features: degree_bins}}

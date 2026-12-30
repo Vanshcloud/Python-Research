@@ -1,0 +1,16 @@
+# Robustness pipeline check: every method on identical perturbed graphs. Numbers are NOT results.
+name: smoke_perturbation
+kind: classification
+datasets: [ppi]
+seeds_n: 2
+train_fractions: [0.5]
+classification_overrides: {node_sets: [eligible]}
+perturbations:
+  - {kind: missing, levels: [0.0, 0.3]}
+  - {kind: noisy, levels: [0.3]}
+methods:
+  - {id: deepwalk, base: deepwalk, overrides: {walk: {num_walks: 2, walk_length: 20}, skipgram: {dim: 32}}}
+  - {id: node2vec_p1_q1, base: node2vec, overrides: {walk: {num_walks: 2, walk_length: 20}, skipgram: {dim: 32}}}
+  - {id: line, base: line, overrides: {dim: 32, samples_per_order: 2000000}}
+  - {id: spectral, base: spectral, overrides: {dim: 32}}
+  - {id: gcn_identity, base: gcn, overrides: {features: identity, max_epochs: 150, min_epochs: 100, patience: 20}}

@@ -1,0 +1,4 @@
+dataset,p,q,mean_val_macro_f1,std_val_macro_f1,n_seeds,method,source_method,weight_decay,epochs,weight_decay_counts
+ppi,4.0,0.5,0.03718577240392305,0.00023594229063564237,2,node2vec_locked,,,,
+ppi,,,,,2,gcn_degree_locked,gcn_degree,0.0,100.0,"{0.0: 1, 5e-05: 1}"
+ppi,,,,,2,gcn_identity_locked,gcn_identity,0.0,150.0,{0.0: 2}

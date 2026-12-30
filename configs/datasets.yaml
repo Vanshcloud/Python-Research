@@ -1,0 +1,19 @@
+# Dataset sources. sha256 values were recorded at first download (2026-09-30);
+# a mismatch aborts preprocessing instead of silently using a different file.
+blogcatalog:
+  url: https://github.com/phanein/deepwalk/raw/master/example_graphs/blogcatalog.mat
+  file: blogcatalog.mat
+  sha256: d4f4fb89ce1ccd4b7e2a183386c000773cc9362cc61f1be5b246a6d9c259da8f
+  source: MATLAB release of BlogCatalog (Tang & Liu) redistributed in the DeepWalk repository
+  reported_in_original_paper: {nodes: 10312, edges: 333983, labels: 39}
+ppi:
+  url: http://snap.stanford.edu/node2vec/Homo_sapiens.mat
+  file: Homo_sapiens.mat
+  sha256: 8a32b88b0576276f02d7aaa3fd282e8617a3e6db8d39abb6212a283363bf1183
+  source: node2vec project page (Grover & Leskovec), BioGRID subgraph with MSigDB hallmark labels
+  reported_in_original_paper: {nodes: 3890, edges: 76584, labels: 50}
+
+preprocessing:
+  symmetrize: true          # adjacency made symmetric (both files already are)
+  binarize: true            # all edge weights set to 1 (both files are already 0/1)
+  remove_self_loops: true   # decision B: see REPRODUCIBILITY_PLAN.md, D-3

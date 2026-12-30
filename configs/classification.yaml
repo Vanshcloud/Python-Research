@@ -1,0 +1,16 @@
+train_fractions: [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+split: iterative_stratification   # Sechidis et al. (2011); one split per (dataset, node_set, fraction, seed), shared by all methods
+validation_fraction: 0.25         # of each training set, stratified the same way; used only for model selection
+node_sets: [eligible, all]        # eligible = degree >= 1 after preprocessing (PRIMARY); all = sensitivity (isolated nodes kept as zero vectors)
+primary_node_set: eligible
+classifier:
+  type: one_vs_rest_logistic_regression
+  C: 1.0
+  penalty: l2
+  solver: liblinear
+  max_iter: 1000
+feature_scalings: [none]          # none = protocol of [4]/DeepWalk; "standard" (train-fitted z-score) available as sensitivity
+decision_rules: [top_k, threshold_0.5]
+primary_decision_rule: top_k
+selection_metric: macro_f1        # validation Macro-F1 with the primary decision rule
+f1_zero_division: 0

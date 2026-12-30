@@ -1,0 +1,33 @@
+{
+ "analysis": "x2",
+ "finished": "2026-12-30T07:36:48+00:00",
+ "wall_seconds": 2527,
+ "jobs": 36,
+ "errors": [],
+ "frozen_code_fingerprint": "48135b125ea0f279",
+ "environment": {
+  "python": "3.12.14",
+  "libraries": {
+   "numpy": "1.26.4",
+   "scipy": "1.13.1",
+   "pandas": "3.0.6",
+   "scikit-learn": "1.9.1",
+   "networkx": "3.7",
+   "gensim": "4.3.3",
+   "numba": "0.67.0",
+   "matplotlib": "3.11.2",
+   "torch": "2.14.0",
+   "torch-geometric": "2.8.0.post1",
+   "pyyaml": "6.0.3"
+  }
+ },
+ "hardware": {
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "cpu": "Apple M4",
+  "cpu_count": 10,
+  "memory_bytes": 17179869184,
+  "gpu_used": false
+ },
+ "pid": 36168
+}

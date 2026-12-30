@@ -1,0 +1,13 @@
+# VALIDATION-ONLY fidelity diagnostic for the Spectral gap with [4] (no test partition is touched).
+# The primary/sensitivity designation (normalised = primary) is already frozen and is NOT chosen from this pilot.
+name: pilot_spectral
+kind: classification
+datasets: [blogcatalog, ppi]
+seeds_n: 3
+train_fractions: [0.5]
+classification_overrides: {node_sets: [eligible], validation_only: true, feature_scalings: [none, standard]}
+methods:
+  - {id: spectral, base: spectral}
+  - {id: spectral_unnormalized, base: spectral, overrides: {row_normalize: false}}
+  - {id: spectral_laplacian_top, base: spectral, overrides: {which: SA}}
+  - {id: spectral_laplacian_top_unnormalized, base: spectral, overrides: {which: SA, row_normalize: false}}

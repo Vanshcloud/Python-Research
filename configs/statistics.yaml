@@ -1,0 +1,15 @@
+# Pre-specified analysis (frozen with EXPERIMENT_PROTOCOL_FROZEN.md).
+primary_test: paired_t          # on per-seed paired differences; effect: mean difference, 95% CI, Cohen's d_z
+sensitivity_test: wilcoxon_exact # historical identifier: SciPy exact requested; not exact with ties; zeros -> approximation
+# Qualification added 2026-10-03: three confirmatory tests are exact; PPI tuned minus p=q=1 has two zeros.
+# Exploratory tied comparisons retain the frozen SciPy 1.13.1 values; the procedure is unchanged.
+alpha: 0.05
+confirmatory:                   # the only family used for "statistically significant" wording
+  experiment: classification_main
+  metric: macro_f1
+  context: {train_fraction: 0.5, node_set: eligible, decision_rule: top_k, perturbation: none}
+  comparisons: [[node2vec_selected, deepwalk], [node2vec_selected, node2vec_p1_q1]]
+  datasets: [blogcatalog, ppi]
+  correction: holm              # over the 4 tests (2 comparisons x 2 datasets)
+exploratory:                    # all other comparisons: reported with effect sizes and CIs; Holm within each file,
+  correction: holm_per_file     # labelled exploratory; never described as confirmatory

@@ -1,0 +1,7 @@
+dataset,p,q,mean_val_macro_f1,std_val_macro_f1,n_seeds,method,source_method,weight_decay,epochs,weight_decay_counts
+blogcatalog,0.25,0.25,0.2241205554729667,0.008359513980498902,10,node2vec_locked,,,,
+ppi,1.0,1.0,0.18690239509597983,0.025837158444299586,10,node2vec_locked,,,,
+blogcatalog,,,,,10,gcn_degree_locked,gcn_degree,0.0,120.0,"{0.0: 6, 5e-05: 4}"
+blogcatalog,,,,,10,gcn_identity_locked,gcn_identity,0.0,714.0,"{0.0: 9, 5e-05: 1}"
+ppi,,,,,10,gcn_degree_locked,gcn_degree,0.0,240.0,"{0.0: 9, 5e-05: 1}"
+ppi,,,,,10,gcn_identity_locked,gcn_identity,0.0,244.0,{0.0: 10}

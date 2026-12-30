@@ -1,0 +1,31 @@
+[project]
+name = "node2vec-repro"
+version = "0.1.0"
+description = "Reproducible reconstruction of the node2vec reproduction/extension study"
+requires-python = "==3.12.*"
+dependencies = [
+    "numpy",
+    "scipy",
+    "pandas",
+    "scikit-learn",
+    "networkx",
+    "gensim==4.3.3",  # 4.4.0 raises "Exception ignored in our_dot_float" with negative sampling; see plan D-9
+    "numba",
+    "matplotlib",
+    "pyyaml",
+    "torch",
+    "torch-geometric",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/repro"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

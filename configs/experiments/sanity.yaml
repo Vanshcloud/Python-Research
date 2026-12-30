@@ -1,0 +1,12 @@
+# Scientific sanity check at the full per-run configuration (d=128, r=10, l=80, k=10),
+# but only 2 seeds and a subset of methods. Used for the timing-based cost estimate.
+name: sanity
+kind: classification
+datasets: [blogcatalog, ppi]
+seeds_n: 2
+train_fractions: [0.1, 0.5, 0.9]
+methods:
+  - {id: deepwalk, base: deepwalk}
+  - {id: node2vec_p1_q1, base: node2vec}
+  - {id: node2vec_p0.25_q0.25, base: node2vec, overrides: {walk: {p: 0.25, q: 0.25}}}
+  - {id: node2vec_p4_q1, base: node2vec, overrides: {walk: {p: 4.0, q: 1.0}}}

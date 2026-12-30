@@ -1,0 +1,399 @@
+result_id,value,display,how,source
+RV.bc.median_degree,21.0,21,median_degree,results/aggregated/dataset_statistics.csv
+RV.bc.max_degree,3992,"3{,}992",max_degree,results/aggregated/dataset_statistics.csv
+RV.bc.min_label,8,8,min_nodes_per_label,results/aggregated/dataset_statistics.csv
+RV.bc.max_label,1623,"1{,}623",max_nodes_per_label,results/aggregated/dataset_statistics.csv
+RV.ppi.median_degree,8.0,8,median_degree,results/aggregated/dataset_statistics.csv
+RV.ppi.max_degree,593,593,max_degree,results/aggregated/dataset_statistics.csv
+RV.ppi.min_label,30,30,min_nodes_per_label,results/aggregated/dataset_statistics.csv
+RV.ppi.max_label,198,198,max_nodes_per_label,results/aggregated/dataset_statistics.csv
+REF4.wiki.gain,21.8,21.8,stated in Table 2 of the original paper,references/grover2016_node2vec.txt
+RV1.max_diff_to_published,0,0,max |arm U - published| over 480 values,results/revision/x1_raw.csv
+RV1.maxsd,0.016948540092169714,0.017,"largest seed SD over all arms, methods and operators",results/revision/x1_raw.csv
+RV1.bc.deg_pos,275.5994257209926,275.6,"mean_degree_pos, mean of 10 seeds (test pairs, residual degrees)",results/revision/x1_match_quality_raw.csv
+RV1.bc.deg_uniform,30.80696530372712,30.8,"mean_degree_uniform, mean of 10 seeds (test pairs, residual degrees)",results/revision/x1_match_quality_raw.csv
+RV1.bc.deg_matched,268.7055170307559,268.7,"mean_degree_matched, mean of 10 seeds (test pairs, residual degrees)",results/revision/x1_match_quality_raw.csv
+RV1.bc.med_pos,99.8,100,"median_degree_pos, mean of 10 seeds (test pairs, residual degrees)",results/revision/x1_match_quality_raw.csv
+RV1.bc.med_uniform,10.7,11,"median_degree_uniform, mean of 10 seeds (test pairs, residual degrees)",results/revision/x1_match_quality_raw.csv
+RV1.bc.med_matched,99.0,99,"median_degree_matched, mean of 10 seeds (test pairs, residual degrees)",results/revision/x1_match_quality_raw.csv
+RV1.bc.within_tol,98.22548385551404,98.2,% of matched test negatives within the 1.1 factor,results/revision/x1_match_quality_raw.csv
+RV1.bc.within_tol_train,91.4540304567312,91.5,% of matched training negatives within the 1.1 factor,results/revision/x1_match_quality_raw.csv
+RV1.bc.max_tol_test,5.5687500000000005,5.6,"widest factor allowed for any matched test negative, over 10 seeds",results/revision/x1_match_quality_raw.csv
+RV1.bc.max_tol_train,8.353125,8.4,"widest factor allowed for any matched train negative, over 10 seeds",results/revision/x1_match_quality_raw.csv
+RV1.bc.cn.U,0.9259357162850597,0.926,"mean AUC, arm U",results/revision/x1_raw.csv
+RV1.bc.cn.T,0.5544880873868643,0.554,"mean AUC, arm T",results/revision/x1_raw.csv
+RV1.bc.jac.U,0.7791440104926968,0.779,"mean AUC, arm U",results/revision/x1_raw.csv
+RV1.bc.jac.T,0.5736827567593089,0.574,"mean AUC, arm T",results/revision/x1_raw.csv
+RV1.bc.aa.U,0.9313562624090629,0.931,"mean AUC, arm U",results/revision/x1_raw.csv
+RV1.bc.aa.T,0.5599227779654223,0.560,"mean AUC, arm T",results/revision/x1_raw.csv
+RV1.bc.pa.U,0.9547801123688309,0.955,"mean AUC, arm U",results/revision/x1_raw.csv
+RV1.bc.pa.T,0.5019211401202427,0.502,"mean AUC, arm T",results/revision/x1_raw.csv
+RV1.bc.deepwalk.U.best,0.9120317007972499,0.912,"best operator (average), arm U",results/revision/x1_raw.csv
+RV1.bc.deepwalk.U.op,average,average,that operator,results/revision/x1_raw.csv
+RV1.bc.deepwalk.T.best,0.6765150325350486,0.677,"best operator (hadamard), arm T",results/revision/x1_raw.csv
+RV1.bc.deepwalk.T.op,hadamard,hadamard,that operator,results/revision/x1_raw.csv
+RV1.bc.deepwalk.B.best,0.688284215614541,0.688,"best operator (hadamard), arm B",results/revision/x1_raw.csv
+RV1.bc.deepwalk.B.op,hadamard,hadamard,that operator,results/revision/x1_raw.csv
+RV1.bc.node2vec_p1_q1.U.best,0.8826611067584691,0.883,"best operator (average), arm U",results/revision/x1_raw.csv
+RV1.bc.node2vec_p1_q1.U.op,average,average,that operator,results/revision/x1_raw.csv
+RV1.bc.node2vec_p1_q1.T.best,0.641111560832565,0.641,"best operator (hadamard), arm T",results/revision/x1_raw.csv
+RV1.bc.node2vec_p1_q1.T.op,hadamard,hadamard,that operator,results/revision/x1_raw.csv
+RV1.bc.node2vec_p1_q1.B.best,0.6659349772325764,0.666,"best operator (hadamard), arm B",results/revision/x1_raw.csv
+RV1.bc.node2vec_p1_q1.B.op,hadamard,hadamard,that operator,results/revision/x1_raw.csv
+RV1.bc.node2vec_selected.U.best,0.8926820954436291,0.893,"best operator (average), arm U",results/revision/x1_raw.csv
+RV1.bc.node2vec_selected.U.op,average,average,that operator,results/revision/x1_raw.csv
+RV1.bc.node2vec_selected.T.best,0.6384072192990751,0.638,"best operator (hadamard), arm T",results/revision/x1_raw.csv
+RV1.bc.node2vec_selected.T.op,hadamard,hadamard,that operator,results/revision/x1_raw.csv
+RV1.bc.node2vec_selected.B.best,0.6700493926169425,0.670,"best operator (hadamard), arm B",results/revision/x1_raw.csv
+RV1.bc.node2vec_selected.B.op,hadamard,hadamard,that operator,results/revision/x1_raw.csv
+RV1.bc.line.U.best,0.9448149867286879,0.945,"best operator (average), arm U",results/revision/x1_raw.csv
+RV1.bc.line.U.op,average,average,that operator,results/revision/x1_raw.csv
+RV1.bc.line.T.best,0.6370052243892299,0.637,"best operator (hadamard), arm T",results/revision/x1_raw.csv
+RV1.bc.line.T.op,hadamard,hadamard,that operator,results/revision/x1_raw.csv
+RV1.bc.line.B.best,0.6712462054502207,0.671,"best operator (hadamard), arm B",results/revision/x1_raw.csv
+RV1.bc.line.B.op,hadamard,hadamard,that operator,results/revision/x1_raw.csv
+RV1.bc.spectral.U.best,0.8569648082872099,0.857,"best operator (average), arm U",results/revision/x1_raw.csv
+RV1.bc.spectral.U.op,average,average,that operator,results/revision/x1_raw.csv
+RV1.bc.spectral.T.best,0.670281043985139,0.670,"best operator (weighted_l2), arm T",results/revision/x1_raw.csv
+RV1.bc.spectral.T.op,weighted_l2,weighted_l2,that operator,results/revision/x1_raw.csv
+RV1.bc.spectral.B.best,0.7234944044926374,0.723,"best operator (weighted_l2), arm B",results/revision/x1_raw.csv
+RV1.bc.spectral.B.op,weighted_l2,weighted_l2,that operator,results/revision/x1_raw.csv
+RV1.bc.best_emb.U,0.9448149867286879,0.945,"best embedding: ('line', 'average')",results/revision/x1_raw.csv
+RV1.bc.best_heur.U,0.9547801123688309,0.955,best heuristic: preferential_attachment,results/revision/x1_raw.csv
+RV1.bc.best_emb.T,0.6765150325350486,0.677,"best embedding: ('deepwalk', 'hadamard')",results/revision/x1_raw.csv
+RV1.bc.best_heur.T,0.5736827567593089,0.574,best heuristic: jaccard,results/revision/x1_raw.csv
+RV1.bc.best_emb.B,0.7234944044926374,0.723,"best embedding: ('spectral', 'weighted_l2')",results/revision/x1_raw.csv
+RV1.bc.best_heur.B,0.5736827567593089,0.574,best heuristic: jaccard,results/revision/x1_raw.csv
+RV1.ppi.deg_pos,39.36787073248071,39.4,"mean_degree_pos, mean of 10 seeds (test pairs, residual degrees)",results/revision/x1_match_quality_raw.csv
+RV1.ppi.deg_uniform,9.629753725821796,9.6,"mean_degree_uniform, mean of 10 seeds (test pairs, residual degrees)",results/revision/x1_match_quality_raw.csv
+RV1.ppi.deg_matched,39.23170647923053,39.2,"mean_degree_matched, mean of 10 seeds (test pairs, residual degrees)",results/revision/x1_match_quality_raw.csv
+RV1.ppi.med_pos,21.8,22,"median_degree_pos, mean of 10 seeds (test pairs, residual degrees)",results/revision/x1_match_quality_raw.csv
+RV1.ppi.med_uniform,4.9,5,"median_degree_uniform, mean of 10 seeds (test pairs, residual degrees)",results/revision/x1_match_quality_raw.csv
+RV1.ppi.med_matched,21.9,22,"median_degree_matched, mean of 10 seeds (test pairs, residual degrees)",results/revision/x1_match_quality_raw.csv
+RV1.ppi.within_tol,99.9952436317514,100.0,% of matched test negatives within the 1.1 factor,results/revision/x1_match_quality_raw.csv
+RV1.ppi.within_tol_train,99.96036569254348,100.0,% of matched training negatives within the 1.1 factor,results/revision/x1_match_quality_raw.csv
+RV1.ppi.max_tol_test,1.65,1.6,"widest factor allowed for any matched test negative, over 10 seeds",results/revision/x1_match_quality_raw.csv
+RV1.ppi.max_tol_train,1.65,1.6,"widest factor allowed for any matched train negative, over 10 seeds",results/revision/x1_match_quality_raw.csv
+RV1.ppi.cn.U,0.7738032867667031,0.774,"mean AUC, arm U",results/revision/x1_raw.csv
+RV1.ppi.cn.T,0.6101603827107654,0.610,"mean AUC, arm T",results/revision/x1_raw.csv
+RV1.ppi.jac.U,0.7613674457050698,0.761,"mean AUC, arm U",results/revision/x1_raw.csv
+RV1.ppi.jac.T,0.6299222395320434,0.630,"mean AUC, arm T",results/revision/x1_raw.csv
+RV1.ppi.aa.U,0.776522636232896,0.777,"mean AUC, arm U",results/revision/x1_raw.csv
+RV1.ppi.aa.T,0.6188266188563465,0.619,"mean AUC, arm T",results/revision/x1_raw.csv
+RV1.ppi.pa.U,0.90090914242919,0.901,"mean AUC, arm U",results/revision/x1_raw.csv
+RV1.ppi.pa.T,0.5010112355954224,0.501,"mean AUC, arm T",results/revision/x1_raw.csv
+RV1.ppi.deepwalk.U.best,0.8613507813232368,0.861,"best operator (weighted_l2), arm U",results/revision/x1_raw.csv
+RV1.ppi.deepwalk.U.op,weighted_l2,weighted_l2,that operator,results/revision/x1_raw.csv
+RV1.ppi.deepwalk.T.best,0.6989969500345105,0.699,"best operator (hadamard), arm T",results/revision/x1_raw.csv
+RV1.ppi.deepwalk.T.op,hadamard,hadamard,that operator,results/revision/x1_raw.csv
+RV1.ppi.deepwalk.B.best,0.7007243958506286,0.701,"best operator (hadamard), arm B",results/revision/x1_raw.csv
+RV1.ppi.deepwalk.B.op,hadamard,hadamard,that operator,results/revision/x1_raw.csv
+RV1.ppi.node2vec_p1_q1.U.best,0.8202601920951839,0.820,"best operator (average), arm U",results/revision/x1_raw.csv
+RV1.ppi.node2vec_p1_q1.U.op,average,average,that operator,results/revision/x1_raw.csv
+RV1.ppi.node2vec_p1_q1.T.best,0.6720401982131241,0.672,"best operator (hadamard), arm T",results/revision/x1_raw.csv
+RV1.ppi.node2vec_p1_q1.T.op,hadamard,hadamard,that operator,results/revision/x1_raw.csv
+RV1.ppi.node2vec_p1_q1.B.best,0.6872341663054335,0.687,"best operator (hadamard), arm B",results/revision/x1_raw.csv
+RV1.ppi.node2vec_p1_q1.B.op,hadamard,hadamard,that operator,results/revision/x1_raw.csv
+RV1.ppi.node2vec_selected.U.best,0.7989942891741184,0.799,"best operator (average), arm U",results/revision/x1_raw.csv
+RV1.ppi.node2vec_selected.U.op,average,average,that operator,results/revision/x1_raw.csv
+RV1.ppi.node2vec_selected.T.best,0.6613991999331564,0.661,"best operator (hadamard), arm T",results/revision/x1_raw.csv
+RV1.ppi.node2vec_selected.T.op,hadamard,hadamard,that operator,results/revision/x1_raw.csv
+RV1.ppi.node2vec_selected.B.best,0.6760491970547239,0.676,"best operator (hadamard), arm B",results/revision/x1_raw.csv
+RV1.ppi.node2vec_selected.B.op,hadamard,hadamard,that operator,results/revision/x1_raw.csv
+RV1.ppi.line.U.best,0.8904707626492309,0.890,"best operator (average), arm U",results/revision/x1_raw.csv
+RV1.ppi.line.U.op,average,average,that operator,results/revision/x1_raw.csv
+RV1.ppi.line.T.best,0.6783876037320797,0.678,"best operator (hadamard), arm T",results/revision/x1_raw.csv
+RV1.ppi.line.T.op,hadamard,hadamard,that operator,results/revision/x1_raw.csv
+RV1.ppi.line.B.best,0.6930611254625587,0.693,"best operator (hadamard), arm B",results/revision/x1_raw.csv
+RV1.ppi.line.B.op,hadamard,hadamard,that operator,results/revision/x1_raw.csv
+RV1.ppi.spectral.U.best,0.8265552868639878,0.827,"best operator (hadamard), arm U",results/revision/x1_raw.csv
+RV1.ppi.spectral.U.op,hadamard,hadamard,that operator,results/revision/x1_raw.csv
+RV1.ppi.spectral.T.best,0.7076206297302191,0.708,"best operator (weighted_l2), arm T",results/revision/x1_raw.csv
+RV1.ppi.spectral.T.op,weighted_l2,weighted_l2,that operator,results/revision/x1_raw.csv
+RV1.ppi.spectral.B.best,0.7269650220782425,0.727,"best operator (hadamard), arm B",results/revision/x1_raw.csv
+RV1.ppi.spectral.B.op,hadamard,hadamard,that operator,results/revision/x1_raw.csv
+RV1.ppi.best_emb.U,0.8904707626492309,0.890,"best embedding: ('line', 'average')",results/revision/x1_raw.csv
+RV1.ppi.best_heur.U,0.90090914242919,0.901,best heuristic: preferential_attachment,results/revision/x1_raw.csv
+RV1.ppi.best_emb.T,0.7076206297302191,0.708,"best embedding: ('spectral', 'weighted_l2')",results/revision/x1_raw.csv
+RV1.ppi.best_heur.T,0.6299222395320434,0.630,best heuristic: jaccard,results/revision/x1_raw.csv
+RV1.ppi.best_emb.B,0.7269650220782425,0.727,"best embedding: ('spectral', 'hadamard')",results/revision/x1_raw.csv
+RV1.ppi.best_heur.B,0.6299222395320434,0.630,best heuristic: jaccard,results/revision/x1_raw.csv
+RV1.bc.B.avg.min,0.5045339095957643,0.505,"lowest mean AUC of the five embeddings with average, arm B",results/revision/x1_raw.csv
+RV1.bc.B.avg.max,0.5133228070059042,0.513,highest: node2vec_p1_q1,results/revision/x1_raw.csv
+RV1.bc.B.had.min,0.6659349772325764,0.666,"lowest mean AUC of the five embeddings with hadamard, arm B",results/revision/x1_raw.csv
+RV1.bc.B.had.max,0.7222553745450335,0.722,highest: spectral,results/revision/x1_raw.csv
+RV1.bc.T.had.wins,50,50,"of 50 (5 embeddings x 10 seeds), Hadamard AUC above the best heuristic of that seed, arm T",results/revision/x1_raw.csv
+RV1.bc.B.had.wins,50,50,"of 50 (5 embeddings x 10 seeds), Hadamard AUC above the best heuristic of that seed, arm B",results/revision/x1_raw.csv
+RV1.ppi.B.avg.min,0.5079547190882734,0.508,"lowest mean AUC of the five embeddings with average, arm B",results/revision/x1_raw.csv
+RV1.ppi.B.avg.max,0.5129894293375858,0.513,highest: spectral,results/revision/x1_raw.csv
+RV1.ppi.B.had.min,0.6760491970547239,0.676,"lowest mean AUC of the five embeddings with hadamard, arm B",results/revision/x1_raw.csv
+RV1.ppi.B.had.max,0.7269650220782425,0.727,highest: spectral,results/revision/x1_raw.csv
+RV1.ppi.T.had.wins,50,50,"of 50 (5 embeddings x 10 seeds), Hadamard AUC above the best heuristic of that seed, arm T",results/revision/x1_raw.csv
+RV1.ppi.B.had.wins,50,50,"of 50 (5 embeddings x 10 seeds), Hadamard AUC above the best heuristic of that seed, arm B",results/revision/x1_raw.csv
+RV2.n_runs,12,12,"traced runs (three collapsed, nine other 50% splits)",results/revision/x2_summary.csv
+RV2.n_match,12,12,"runs whose published epoch, weight decay and validation score are recovered exactly",results/revision/x2_summary.csv
+RV2.c0.best_epoch,24,24,selected epoch,results/revision/x2_summary.csv
+RV2.c0.stopped_at,100,100,stopping epoch of the selected weight decay,results/revision/x2_summary.csv
+RV2.c0.best_val,0.02294338180863,0.023,best validation Macro-F1 before the stop,results/revision/x2_summary.csv
+RV2.c0.best_val_1000,0.2101485522884179,0.210,best validation Macro-F1 of the same configuration within 1000 epochs without stopping,results/revision/x2_summary.csv
+RV2.c0.leave,229,229,first epoch with validation Macro-F1 > 0.1,results/revision/x2_summary.csv
+RV2.c0.stops,"100, 100, 100","100, 100, 100",stopping epochs for the three weight decays,results/revision/x2_summary.csv
+RV2.c0.escaped,0,0,weight decays (of 3) that left the plateau before the stop,results/revision/x2_summary.csv
+RV2.c0.escaped_1000,1,1,weight decays (of 3) that leave the plateau within 1000 epochs,results/revision/x2_summary.csv
+RV2.c1.best_epoch,51,51,selected epoch,results/revision/x2_summary.csv
+RV2.c1.stopped_at,101,101,stopping epoch of the selected weight decay,results/revision/x2_summary.csv
+RV2.c1.best_val,0.0291524183216062,0.029,best validation Macro-F1 before the stop,results/revision/x2_summary.csv
+RV2.c1.best_val_1000,0.2309321637963367,0.231,best validation Macro-F1 of the same configuration within 1000 epochs without stopping,results/revision/x2_summary.csv
+RV2.c1.leave,234,234,first epoch with validation Macro-F1 > 0.1,results/revision/x2_summary.csv
+RV2.c1.stops,"101, 100, 100","101, 100, 100",stopping epochs for the three weight decays,results/revision/x2_summary.csv
+RV2.c1.escaped,0,0,weight decays (of 3) that left the plateau before the stop,results/revision/x2_summary.csv
+RV2.c1.escaped_1000,1,1,weight decays (of 3) that leave the plateau within 1000 epochs,results/revision/x2_summary.csv
+RV2.c2.best_epoch,382,382,selected epoch,results/revision/x2_summary.csv
+RV2.c2.stopped_at,432,432,stopping epoch of the selected weight decay,results/revision/x2_summary.csv
+RV2.c2.best_val,0.0344151642867068,0.034,best validation Macro-F1 before the stop,results/revision/x2_summary.csv
+RV2.c2.best_val_1000,0.0344151642867068,0.034,best validation Macro-F1 of the same configuration within 1000 epochs without stopping,results/revision/x2_summary.csv
+RV2.c2.leave,never,never,first epoch with validation Macro-F1 > 0.1,results/revision/x2_summary.csv
+RV2.c2.stops,"100, 432, 392","100, 432, 392",stopping epochs for the three weight decays,results/revision/x2_summary.csv
+RV2.c2.escaped,0,0,weight decays (of 3) that left the plateau before the stop,results/revision/x2_summary.csv
+RV2.c2.escaped_1000,1,1,weight decays (of 3) that leave the plateau within 1000 epochs,results/revision/x2_summary.csv
+RV2.ok.leave_min,158.0,158,earliest epoch at which the 27 other traces pass 0.1,results/revision/x2_summary.csv
+RV2.ok.leave_median,185.0,185,median of the same,results/revision/x2_summary.csv
+RV2.ok.leave_max,211.0,211,latest,results/revision/x2_summary.csv
+RV2.ok.never,18,18,"of the 27 other traces, how many never pass 0.1 in 1000 epochs",results/revision/x2_summary.csv
+RV2.ok.stopped_on_plateau,18,18,"of the 27 other traces, how many the stopping rule ends on the plateau",results/revision/x2_summary.csv
+RV2.wd0.n_left,12,12,"of 12 traces without weight decay, how many pass validation Macro-F1 0.1 within 1000 epochs",results/revision/x2_summary.csv
+RV2.wd0.leave_min,158.0,158,earliest epoch at which they do,results/revision/x2_summary.csv
+RV2.wd0.leave_max,234.0,234,latest,results/revision/x2_summary.csv
+RV2.wdpos.n_left,0,0,"of 24 traces with non-zero weight decay, how many pass 0.1",results/revision/x2_summary.csv
+RV2.c0.wd0.stop,100,100,stopping epoch without weight decay,results/revision/x2_summary.csv
+RV2.c0.wd0.val,0.02294338180863,0.0229,its best validation Macro-F1 before the stop,results/revision/x2_summary.csv
+RV2.c0.wd0.val1000,0.2101485522884179,0.210,best validation Macro-F1 of the same model within 1000 epochs,results/revision/x2_summary.csv
+RV2.c1.wd0.stop,101,101,stopping epoch without weight decay,results/revision/x2_summary.csv
+RV2.c1.wd0.val,0.0291524183216062,0.0292,its best validation Macro-F1 before the stop,results/revision/x2_summary.csv
+RV2.c1.wd0.val1000,0.2309321637963367,0.231,best validation Macro-F1 of the same model within 1000 epochs,results/revision/x2_summary.csv
+RV2.c2.wd0.stop,100,100,stopping epoch without weight decay,results/revision/x2_summary.csv
+RV2.c2.wd0.val,0.0338782619645018,0.0339,its best validation Macro-F1 before the stop,results/revision/x2_summary.csv
+RV2.c2.wd0.val1000,0.2485433811954172,0.249,best validation Macro-F1 of the same model within 1000 epochs,results/revision/x2_summary.csv
+RV2.c2.val4,0.0344151642867068,0.0344,validation Macro-F1 of the selected (non-zero weight decay) model,results/revision/x2_summary.csv
+RV3.max_diff_to_published,0,0,max |recomputed - published| Macro-F1 over 240 values,results/revision/x3_raw.csv
+RV3.maxsd_no_gcn,0.008465658199655458,0.008,"largest seed SD of Macro-F1, GCN excluded",results/revision/x3_raw.csv
+RV3.bc.deepwalk.label_count,0.2399524467162975,0.240,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.deepwalk.label_count.micro,0.3884910333897399,0.388,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.deepwalk.fixed_0.5,0.15346486474575577,0.153,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.deepwalk.fixed_0.5.micro,0.2952341817157343,0.295,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.deepwalk.global_val,0.22525888286622325,0.225,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.deepwalk.global_val.micro,0.36230917365660353,0.362,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.deepwalk.per_label_val,0.23784356555099645,0.238,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.deepwalk.per_label_val.micro,0.2589565325223063,0.259,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.node2vec_p1_q1.label_count,0.21910396595742815,0.219,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.node2vec_p1_q1.label_count.micro,0.38115469346567676,0.381,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.node2vec_p1_q1.fixed_0.5,0.1348752993036407,0.135,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.node2vec_p1_q1.fixed_0.5.micro,0.27857695607466304,0.279,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.node2vec_p1_q1.global_val,0.2084795046090298,0.208,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.node2vec_p1_q1.global_val.micro,0.3541201528545869,0.354,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.node2vec_p1_q1.per_label_val,0.2256736434461688,0.226,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.node2vec_p1_q1.per_label_val.micro,0.24130233280345634,0.241,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.node2vec_selected.label_count,0.2367481389564167,0.237,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.node2vec_selected.label_count.micro,0.39173891994993804,0.392,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.node2vec_selected.fixed_0.5,0.14735490993241518,0.147,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.node2vec_selected.fixed_0.5.micro,0.2904554282650876,0.290,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.node2vec_selected.global_val,0.22044058234836061,0.220,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.node2vec_selected.global_val.micro,0.3564445552458396,0.356,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.node2vec_selected.per_label_val,0.23287162327323277,0.233,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.node2vec_selected.per_label_val.micro,0.25964719282449245,0.260,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.line.label_count,0.2437770801838614,0.244,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.line.label_count.micro,0.406524352845181,0.407,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.line.fixed_0.5,0.1351792835987856,0.135,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.line.fixed_0.5.micro,0.29148766384062147,0.291,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.line.global_val,0.22757667082100638,0.228,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.line.global_val.micro,0.3711997371928414,0.371,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.line.per_label_val,0.25522500873070464,0.255,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.line.per_label_val.micro,0.27693367991336826,0.277,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.spectral.label_count,0.2732703470356206,0.273,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.spectral.label_count.micro,0.42929770980756266,0.429,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.spectral.fixed_0.5,0.16662704196521058,0.167,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.spectral.fixed_0.5.micro,0.31586131421524677,0.316,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.spectral.global_val,0.25715098472601106,0.257,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.spectral.global_val.micro,0.4080149506366171,0.408,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.spectral.per_label_val,0.2797475786973036,0.280,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.spectral.per_label_val.micro,0.30469167916262235,0.305,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.gcn_identity.label_count,0.22111976800188823,0.221,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.gcn_identity.label_count.micro,0.37664206106087605,0.377,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.gcn_identity.fixed_0.5,0.1416413220925221,0.142,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.gcn_identity.fixed_0.5.micro,0.2423776373305424,0.242,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.gcn_identity.global_val,0.16368437209963393,0.164,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.gcn_identity.global_val.micro,0.2583196625429293,0.258,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.gcn_identity.per_label_val,0.16286000686131813,0.163,mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.gcn_identity.per_label_val.micro,0.1619971712647858,0.162,mean Micro-F1,results/revision/x3_raw.csv
+RV3.bc.fixed_0.5.dmin,-0.10859779658507582,$-$0.109,smallest (rule - label count) mean Macro-F1 difference: line,results/revision/x3_raw.csv
+RV3.bc.fixed_0.5.dmax,-0.07947844590936615,$-$0.079,largest: gcn_identity,results/revision/x3_raw.csv
+RV3.bc.fixed_0.5.micro.dmin,-0.13426442373033365,$-$0.134,Micro-F1: gcn_identity,results/revision/x3_raw.csv
+RV3.bc.fixed_0.5.micro.dmax,-0.0932568516740056,$-$0.093,Micro-F1: deepwalk,results/revision/x3_raw.csv
+RV3.bc.fixed_0.5.npred_min,0.31356625169455815,0.31,"fewest labels per node predicted, over methods",results/revision/x3_raw.csv
+RV3.bc.fixed_0.5.npred_max,0.8129490425902122,0.81,most,results/revision/x3_raw.csv
+RV3.bc.fixed_0.5.empty_min,61.970761286,62,"% of test nodes with no predicted label, min over methods",results/revision/x3_raw.csv
+RV3.bc.fixed_0.5.empty_max,71.99259958339216,72,max,results/revision/x3_raw.csv
+RV3.bc.global_val.dmin,-0.0574353959022543,$-$0.057,smallest (rule - label count) mean Macro-F1 difference: gcn_identity,results/revision/x3_raw.csv
+RV3.bc.global_val.dmax,-0.01062446134839834,$-$0.011,largest: node2vec_p1_q1,results/revision/x3_raw.csv
+RV3.bc.global_val.micro.dmin,-0.11832239851794674,$-$0.118,Micro-F1: gcn_identity,results/revision/x3_raw.csv
+RV3.bc.global_val.micro.dmax,-0.021282759170945575,$-$0.021,Micro-F1: spectral,results/revision/x3_raw.csv
+RV3.bc.global_val.npred_min,1.5761047758991658,1.58,"fewest labels per node predicted, over methods",results/revision/x3_raw.csv
+RV3.bc.global_val.npred_max,5.524645257966463,5.52,most,results/revision/x3_raw.csv
+RV3.bc.global_val.empty_min,9.407706608190711,9,"% of test nodes with no predicted label, min over methods",results/revision/x3_raw.csv
+RV3.bc.global_val.empty_max,31.64819876154197,32,max,results/revision/x3_raw.csv
+RV3.bc.per_label_val.dmin,-0.058259761140570104,$-$0.058,smallest (rule - label count) mean Macro-F1 difference: gcn_identity,results/revision/x3_raw.csv
+RV3.bc.per_label_val.dmax,0.011447928546843233,0.011,largest: line,results/revision/x3_raw.csv
+RV3.bc.per_label_val.micro.dmin,-0.21464488979609025,$-$0.215,Micro-F1: gcn_identity,results/revision/x3_raw.csv
+RV3.bc.per_label_val.micro.dmax,-0.1246060306449403,$-$0.125,Micro-F1: spectral,results/revision/x3_raw.csv
+RV3.bc.per_label_val.npred_min,2.2815090440899004,2.28,"fewest labels per node predicted, over methods",results/revision/x3_raw.csv
+RV3.bc.per_label_val.npred_max,6.047365032183362,6.05,most,results/revision/x3_raw.csv
+RV3.bc.per_label_val.empty_min,5.992808428033731,6,"% of test nodes with no predicted label, min over methods",results/revision/x3_raw.csv
+RV3.bc.per_label_val.empty_max,12.334941726176583,12,max,results/revision/x3_raw.csv
+RV3.bc.ntrue,1.4045419305735083,1.40,true labels per test node,results/revision/x3_raw.csv
+RV3.bc.label_count.order,spectral > line > deepwalk > node2vec_selected > gcn_identity > node2vec_p1_q1,spectral > line > deepwalk > node2vec_selected > gcn_identity > node2vec_p1_q1,methods by mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.fixed_0.5.order,spectral > deepwalk > node2vec_selected > gcn_identity > line > node2vec_p1_q1,spectral > deepwalk > node2vec_selected > gcn_identity > line > node2vec_p1_q1,methods by mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.global_val.order,spectral > line > deepwalk > node2vec_selected > node2vec_p1_q1 > gcn_identity,spectral > line > deepwalk > node2vec_selected > node2vec_p1_q1 > gcn_identity,methods by mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.per_label_val.order,spectral > line > deepwalk > node2vec_selected > node2vec_p1_q1 > gcn_identity,spectral > line > deepwalk > node2vec_selected > node2vec_p1_q1 > gcn_identity,methods by mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.deepwalk.label_count,0.18549040186765486,0.185,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.deepwalk.label_count.micro,0.21413383827676621,0.214,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.deepwalk.fixed_0.5,0.07512601386285929,0.075,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.deepwalk.fixed_0.5.micro,0.09269524939789305,0.093,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.deepwalk.global_val,0.16438649864494453,0.164,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.deepwalk.global_val.micro,0.18487165610098572,0.185,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.deepwalk.per_label_val,0.15281604343732838,0.153,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.deepwalk.per_label_val.micro,0.11988317035997757,0.120,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.node2vec_p1_q1.label_count,0.1842458885380316,0.184,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.node2vec_p1_q1.label_count.micro,0.21488874015125034,0.215,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.node2vec_p1_q1.fixed_0.5,0.06437261103231459,0.064,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.node2vec_p1_q1.fixed_0.5.micro,0.08555639184652097,0.086,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.node2vec_p1_q1.global_val,0.17552715597102733,0.176,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.node2vec_p1_q1.global_val.micro,0.19526420026640423,0.195,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.node2vec_p1_q1.per_label_val,0.16814302125120134,0.168,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.node2vec_p1_q1.per_label_val.micro,0.1370100583679586,0.137,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.node2vec_selected.label_count,0.1828856363724449,0.183,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.node2vec_selected.label_count.micro,0.214343398301898,0.214,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.node2vec_selected.fixed_0.5,0.06347499537749168,0.063,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.node2vec_selected.fixed_0.5.micro,0.08477578510889311,0.085,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.node2vec_selected.global_val,0.1738953185737599,0.174,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.node2vec_selected.global_val.micro,0.19881342811466599,0.199,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.node2vec_selected.per_label_val,0.16437799888801993,0.164,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.node2vec_selected.per_label_val.micro,0.13418610802489883,0.134,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.line.label_count,0.18282618010556187,0.183,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.line.label_count.micro,0.22973958645509857,0.230,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.line.fixed_0.5,0.029295292671782557,0.029,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.line.fixed_0.5.micro,0.046990454712111704,0.047,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.line.global_val,0.17358525741716488,0.174,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.line.global_val.micro,0.20420597362013915,0.204,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.line.per_label_val,0.17692482012007132,0.177,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.line.per_label_val.micro,0.1469906325244081,0.147,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.spectral.label_count,0.1886113585928679,0.189,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.spectral.label_count.micro,0.2379838795523527,0.238,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.spectral.fixed_0.5,0.02065162592129625,0.021,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.spectral.fixed_0.5.micro,0.033899173848130126,0.034,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.spectral.global_val,0.17532488013595876,0.175,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.spectral.global_val.micro,0.204786008647097,0.205,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.spectral.per_label_val,0.17875661444243834,0.179,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.spectral.per_label_val.micro,0.14777683963103824,0.148,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.gcn_identity.label_count,0.19753058884191801,0.198,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.gcn_identity.label_count.micro,0.2369543389541972,0.237,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.gcn_identity.fixed_0.5,0.10642112271581727,0.106,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.gcn_identity.fixed_0.5.micro,0.12580013527130832,0.126,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.gcn_identity.global_val,0.132307460683903,0.132,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.gcn_identity.global_val.micro,0.14875736631631525,0.149,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.gcn_identity.per_label_val,0.12200275895632787,0.122,mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.gcn_identity.per_label_val.micro,0.10320399788631487,0.103,mean Micro-F1,results/revision/x3_raw.csv
+RV3.ppi.fixed_0.5.dmin,-0.16795973267157166,$-$0.168,smallest (rule - label count) mean Macro-F1 difference: spectral,results/revision/x3_raw.csv
+RV3.ppi.fixed_0.5.dmax,-0.09110946612610074,$-$0.091,largest: gcn_identity,results/revision/x3_raw.csv
+RV3.ppi.fixed_0.5.micro.dmin,-0.20408470570422257,$-$0.204,Micro-F1: spectral,results/revision/x3_raw.csv
+RV3.ppi.fixed_0.5.micro.dmax,-0.11115420368288889,$-$0.111,Micro-F1: gcn_identity,results/revision/x3_raw.csv
+RV3.ppi.fixed_0.5.npred_min,0.04477313344365916,0.04,"fewest labels per node predicted, over methods",results/revision/x3_raw.csv
+RV3.ppi.fixed_0.5.npred_max,1.072282865035557,1.07,most,results/revision/x3_raw.csv
+RV3.ppi.fixed_0.5.empty_min,56.996088275772664,57,"% of test nodes with no predicted label, min over methods",results/revision/x3_raw.csv
+RV3.ppi.fixed_0.5.empty_max,95.60570186804307,96,max,results/revision/x3_raw.csv
+RV3.ppi.global_val.dmin,-0.06522312815801501,$-$0.065,smallest (rule - label count) mean Macro-F1 difference: gcn_identity,results/revision/x3_raw.csv
+RV3.ppi.global_val.dmax,-0.008718732567004256,$-$0.009,largest: node2vec_p1_q1,results/revision/x3_raw.csv
+RV3.ppi.global_val.micro.dmin,-0.08819697263788195,$-$0.088,Micro-F1: gcn_identity,results/revision/x3_raw.csv
+RV3.ppi.global_val.micro.dmax,-0.015529970187232012,$-$0.016,Micro-F1: node2vec_selected,results/revision/x3_raw.csv
+RV3.ppi.global_val.npred_min,2.462938575038905,2.46,"fewest labels per node predicted, over methods",results/revision/x3_raw.csv
+RV3.ppi.global_val.npred_max,3.8733365598605687,3.87,most,results/revision/x3_raw.csv
+RV3.ppi.global_val.empty_min,4.89046651102708,5,"% of test nodes with no predicted label, min over methods",results/revision/x3_raw.csv
+RV3.ppi.global_val.empty_max,26.97885994268796,27,max,results/revision/x3_raw.csv
+RV3.ppi.per_label_val.dmin,-0.07552782988559015,$-$0.076,smallest (rule - label count) mean Macro-F1 difference: gcn_identity,results/revision/x3_raw.csv
+RV3.ppi.per_label_val.dmax,-0.005901359985490545,$-$0.006,largest: line,results/revision/x3_raw.csv
+RV3.ppi.per_label_val.micro.dmin,-0.13375034106788233,$-$0.134,Micro-F1: gcn_identity,results/revision/x3_raw.csv
+RV3.ppi.per_label_val.micro.dmax,-0.07787868178329174,$-$0.078,Micro-F1: node2vec_p1_q1,results/revision/x3_raw.csv
+RV3.ppi.per_label_val.npred_min,5.3015875374454335,5.30,"fewest labels per node predicted, over methods",results/revision/x3_raw.csv
+RV3.ppi.per_label_val.npred_max,7.498728480079123,7.50,most,results/revision/x3_raw.csv
+RV3.ppi.per_label_val.empty_min,0.198012074327513,0,"% of test nodes with no predicted label, min over methods",results/revision/x3_raw.csv
+RV3.ppi.per_label_val.empty_max,6.600404397476329,7,max,results/revision/x3_raw.csv
+RV3.ppi.ntrue,1.714522633455798,1.71,true labels per test node,results/revision/x3_raw.csv
+RV3.ppi.label_count.order,gcn_identity > spectral > deepwalk > node2vec_p1_q1 > node2vec_selected > line,gcn_identity > spectral > deepwalk > node2vec_p1_q1 > node2vec_selected > line,methods by mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.fixed_0.5.order,gcn_identity > deepwalk > node2vec_p1_q1 > node2vec_selected > line > spectral,gcn_identity > deepwalk > node2vec_p1_q1 > node2vec_selected > line > spectral,methods by mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.global_val.order,node2vec_p1_q1 > spectral > node2vec_selected > line > deepwalk > gcn_identity,node2vec_p1_q1 > spectral > node2vec_selected > line > deepwalk > gcn_identity,methods by mean Macro-F1,results/revision/x3_raw.csv
+RV3.ppi.per_label_val.order,spectral > line > node2vec_p1_q1 > node2vec_selected > deepwalk > gcn_identity,spectral > line > node2vec_p1_q1 > node2vec_selected > deepwalk > gcn_identity,methods by mean Macro-F1,results/revision/x3_raw.csv
+RV3.bc.global_val.emb.macro.dmin,-0.01630755660805608,$-$0.016,five embeddings: lowest (rule - label count) mean macro_f1: node2vec_selected,results/revision/x3_raw.csv
+RV3.bc.global_val.emb.macro.dmax,-0.01062446134839834,$-$0.011,highest: node2vec_p1_q1,results/revision/x3_raw.csv
+RV3.bc.global_val.emb.macro.loss_min,0.01062446134839834,0.011,smallest loss against the label-count rule,results/revision/x3_raw.csv
+RV3.bc.global_val.emb.macro.loss_max,0.01630755660805608,0.016,largest loss,results/revision/x3_raw.csv
+RV3.bc.global_val.emb.micro.dmin,-0.03532461565233963,$-$0.035,five embeddings: lowest (rule - label count) mean micro_f1: line,results/revision/x3_raw.csv
+RV3.bc.global_val.emb.micro.dmax,-0.021282759170945575,$-$0.021,highest: spectral,results/revision/x3_raw.csv
+RV3.bc.global_val.emb.micro.loss_min,0.021282759170945575,0.021,smallest loss against the label-count rule,results/revision/x3_raw.csv
+RV3.bc.global_val.emb.micro.loss_max,0.03532461565233963,0.035,largest loss,results/revision/x3_raw.csv
+RV3.bc.global_val.emb.npred_min,1.5761047758991658,1.6,five embeddings: fewest labels per node predicted,results/revision/x3_raw.csv
+RV3.bc.global_val.emb.npred_max,1.9103676250430752,1.9,most,results/revision/x3_raw.csv
+RV3.bc.global_val.tuning_gain,0.011961077739330805,0.012,"tuned node2vec minus p=q=1, mean Macro-F1",results/revision/x3_raw.csv
+RV3.bc.per_label_val.emb.macro.dmin,-0.003876515683183923,$-$0.004,five embeddings: lowest (rule - label count) mean macro_f1: node2vec_selected,results/revision/x3_raw.csv
+RV3.bc.per_label_val.emb.macro.dmax,0.011447928546843233,0.011,highest: line,results/revision/x3_raw.csv
+RV3.bc.per_label_val.emb.macro.loss_min,-0.011447928546843233,$-$0.011,smallest loss against the label-count rule,results/revision/x3_raw.csv
+RV3.bc.per_label_val.emb.macro.loss_max,0.003876515683183923,0.004,largest loss,results/revision/x3_raw.csv
+RV3.bc.per_label_val.emb.micro.dmin,-0.13985236066222043,$-$0.140,five embeddings: lowest (rule - label count) mean micro_f1: node2vec_p1_q1,results/revision/x3_raw.csv
+RV3.bc.per_label_val.emb.micro.dmax,-0.1246060306449403,$-$0.125,highest: spectral,results/revision/x3_raw.csv
+RV3.bc.per_label_val.emb.micro.loss_min,0.1246060306449403,0.125,smallest loss against the label-count rule,results/revision/x3_raw.csv
+RV3.bc.per_label_val.emb.micro.loss_max,0.13985236066222043,0.140,largest loss,results/revision/x3_raw.csv
+RV3.bc.per_label_val.emb.npred_min,2.2815090440899004,2.3,five embeddings: fewest labels per node predicted,results/revision/x3_raw.csv
+RV3.bc.per_label_val.emb.npred_max,2.706353102374755,2.7,most,results/revision/x3_raw.csv
+RV3.bc.per_label_val.tuning_gain,0.007197979827063966,0.007,"tuned node2vec minus p=q=1, mean Macro-F1",results/revision/x3_raw.csv
+RV3.ppi.global_val.emb.macro.dmin,-0.02110390322271033,$-$0.021,five embeddings: lowest (rule - label count) mean macro_f1: deepwalk,results/revision/x3_raw.csv
+RV3.ppi.global_val.emb.macro.dmax,-0.008718732567004256,$-$0.009,highest: node2vec_p1_q1,results/revision/x3_raw.csv
+RV3.ppi.global_val.emb.macro.loss_min,0.008718732567004256,0.009,smallest loss against the label-count rule,results/revision/x3_raw.csv
+RV3.ppi.global_val.emb.macro.loss_max,0.02110390322271033,0.021,largest loss,results/revision/x3_raw.csv
+RV3.ppi.global_val.emb.micro.dmin,-0.033197870905255694,$-$0.033,five embeddings: lowest (rule - label count) mean micro_f1: spectral,results/revision/x3_raw.csv
+RV3.ppi.global_val.emb.micro.dmax,-0.015529970187232012,$-$0.016,highest: node2vec_selected,results/revision/x3_raw.csv
+RV3.ppi.global_val.emb.micro.loss_min,0.015529970187232012,0.016,smallest loss against the label-count rule,results/revision/x3_raw.csv
+RV3.ppi.global_val.emb.micro.loss_max,0.033197870905255694,0.033,largest loss,results/revision/x3_raw.csv
+RV3.ppi.global_val.emb.npred_min,2.462938575038905,2.5,five embeddings: fewest labels per node predicted,results/revision/x3_raw.csv
+RV3.ppi.global_val.emb.npred_max,3.7446423270887528,3.7,most,results/revision/x3_raw.csv
+RV3.ppi.global_val.tuning_gain,-0.0016318373972674383,$-$0.002,"tuned node2vec minus p=q=1, mean Macro-F1",results/revision/x3_raw.csv
+RV3.ppi.per_label_val.emb.macro.dmin,-0.03267435843032648,$-$0.033,five embeddings: lowest (rule - label count) mean macro_f1: deepwalk,results/revision/x3_raw.csv
+RV3.ppi.per_label_val.emb.macro.dmax,-0.005901359985490545,$-$0.006,highest: line,results/revision/x3_raw.csv
+RV3.ppi.per_label_val.emb.macro.loss_min,0.005901359985490545,0.006,smallest loss against the label-count rule,results/revision/x3_raw.csv
+RV3.ppi.per_label_val.emb.macro.loss_max,0.03267435843032648,0.033,largest loss,results/revision/x3_raw.csv
+RV3.ppi.per_label_val.emb.micro.dmin,-0.09425066791678864,$-$0.094,five embeddings: lowest (rule - label count) mean micro_f1: deepwalk,results/revision/x3_raw.csv
+RV3.ppi.per_label_val.emb.micro.dmax,-0.07787868178329174,$-$0.078,highest: node2vec_p1_q1,results/revision/x3_raw.csv
+RV3.ppi.per_label_val.emb.micro.loss_min,0.07787868178329174,0.078,smallest loss against the label-count rule,results/revision/x3_raw.csv
+RV3.ppi.per_label_val.emb.micro.loss_max,0.09425066791678864,0.094,largest loss,results/revision/x3_raw.csv
+RV3.ppi.per_label_val.emb.npred_min,5.3015875374454335,5.3,five embeddings: fewest labels per node predicted,results/revision/x3_raw.csv
+RV3.ppi.per_label_val.emb.npred_max,6.517238331908848,6.5,most,results/revision/x3_raw.csv
+RV3.ppi.per_label_val.tuning_gain,-0.0037650223631814084,$-$0.004,"tuned node2vec minus p=q=1, mean Macro-F1",results/revision/x3_raw.csv
+RV4.bc.max,9.704009021105607,9.7,"max over the 25 (p,q) settings, reached at p=0.25, q=4",results/revision/x4_raw.csv
+RV4.bc.p1q1,1.0,1,p=q=1,results/revision/x4_raw.csv
+RV4.bc.median,1.6270635654751249,1.6,median over the 25 settings,results/revision/x4_raw.csv
+RV4.ppi.max,9.008420685532084,9.0,"max over the 25 (p,q) settings, reached at p=0.25, q=4",results/revision/x4_raw.csv
+RV4.ppi.p1q1,1.0,1,p=q=1,results/revision/x4_raw.csv
+RV4.ppi.median,1.7149232762056597,1.7,median over the 25 settings,results/revision/x4_raw.csv
+RV4.er.max,6.6199311946836845,6.6,"max over the 25 (p,q) settings, reached at p=0.25, q=4",results/revision/x4_raw.csv
+RV4.er.p1q1,1.0,1,p=q=1,results/revision/x4_raw.csv
+RV4.er.median,1.8197809579049828,1.8,median over the 25 settings,results/revision/x4_raw.csv
+RV4.bc.locked,1.2804886266435918,1.3,locked BlogCatalog setting,results/revision/x4_raw.csv
+RV4.e5.walkshare.min,0.8253166526473626,0.8,"min over method and size of the median walk share of embedding time, %",results/raw/scalability.csv
+RV4.e5.walkshare.max,2.778916671561989,2.8,max of the same,results/raw/scalability.csv
+RV4.e5.n2v.walkshare.max,2.778916671561989,2.8,node2vec only,results/raw/scalability.csv
+RV4.e5.trainshare.min,82.04467410758257,82,"min over method and size of the median training share, %",results/raw/scalability.csv
+RV4.e5.trainshare.max,90.52605260888635,91,max of the same,results/raw/scalability.csv
+RV4.bc.alias_millions,368.883274,368.9,"sum of squared degrees = entries of all second-order alias tables, millions",graph degrees
+RV4.bc.alias_per_edge,1104.4971570409273,1104,the same per undirected edge,graph degrees
+RV4.ppi.alias_millions,6.045898,6.0,"sum of squared degrees = entries of all second-order alias tables, millions",graph degrees
+RV4.ppi.alias_per_edge,159.75420795349453,160,the same per undirected edge,graph degrees
+RV4.er.alias_millions,10.99551,11.0,"sum of squared degrees = entries of all second-order alias tables, millions",graph degrees
+RV4.er.alias_per_edge,21.99102,22,the same per undirected edge,graph degrees
+RV4.worst_increase,24.18771577817632,24,(max proposals - 1) x max node2vec walk share: increase of embedding time in % if walk time were proportional to proposals,results/revision/x4_raw.csv; results/raw/scalability.csv

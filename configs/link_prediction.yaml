@@ -1,0 +1,8 @@
+test_edge_fraction: 0.5           # of all edges, removed uniformly while keeping a random spanning forest
+validation_edge_fraction: 0.2     # of residual edges; inner split used ONLY for node2vec (p, q) selection
+node_set: eligible                # pairs are drawn among nodes with degree >= 1
+operators: [average, hadamard, weighted_l1, weighted_l2]
+selection_operator: hadamard
+selection_metric: roc_auc
+classifier: {C: 1.0, penalty: l2, solver: liblinear, max_iter: 1000}
+heuristics: [common_neighbors, jaccard, adamic_adar, preferential_attachment]

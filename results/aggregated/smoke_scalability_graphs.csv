@@ -1,0 +1,4 @@
+n,graph_seed,n_nodes,edges,isolated_nodes,graph_sha256,distinct_checksums,methods
+2000,1000,2000,10000,0,e20a32ee02d7d61e7b40cbd75cf19aa91812c708bab7d4c14410a4cc8b94fd77,1,"deepwalk,node2vec"
+2000,1001,2000,10000,0,3ff88d5662fb68e7aae96a23c6b12b459d45d489860c02cb6d2404a3770fc48f,1,"deepwalk,node2vec"
+5000,1000,5000,25000,1,896348b43dbeb325e8d5ebaa1ae986d976003140f30a360cb6731d1d2c916706,1,"deepwalk,node2vec"

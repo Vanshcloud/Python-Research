@@ -1,0 +1,15 @@
+# Instrumentation smoke test for the E5 runner only; NOT results.
+name: smoke_scalability
+avg_degree: 10
+threads: 8                      # same budget for both methods (walks: single-threaded numba for both)
+sizes: [2000, 5000]
+repetitions: {default: 2, 5000: 1}
+max_swap_growth_mb: 512         # stop the series if a run grows swap by more than this
+methods:
+  - {id: node2vec, base: node2vec}     # p = q = 1 via the second-order walker (timing does not depend on labels)
+  - {id: deepwalk, base: deepwalk}
+order: counterbalanced
+pause_seconds: 1
+require_sleep_prevention: true
+enforce_power: false
+max_invalid_reruns: 2

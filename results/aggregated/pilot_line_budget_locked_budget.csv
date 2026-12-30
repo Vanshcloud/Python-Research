@@ -1,0 +1,3 @@
+dataset,samples_per_order,rule_epsilon
+blogcatalog,100000000,0.005
+ppi,100000000,0.005

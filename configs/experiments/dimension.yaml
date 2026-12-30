@@ -1,0 +1,9 @@
+# E2: embedding-dimension sensitivity for node2vec with (p, q) LOCKED per dataset from E1 validation scores
+# at the reference setup (scripts/lock_reference.py classification_main). d = 128 is the reference point.
+name: dimension
+kind: classification
+datasets: [blogcatalog, ppi]
+train_fractions: [0.5]
+classification_overrides: {node_sets: [eligible]}
+methods:
+  - {id: node2vec_locked, base: node2vec, lock_from: classification_main, dims: [16, 32, 64, 128, 256]}

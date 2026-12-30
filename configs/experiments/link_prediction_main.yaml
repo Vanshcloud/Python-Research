@@ -1,0 +1,11 @@
+# E4: link prediction. The edge-classifier training scheme is an OPEN checkpoint item (plan section 12, item 2).
+name: link_prediction_main
+kind: link_prediction
+datasets: [blogcatalog, ppi]
+methods:
+  - {id: heuristics, base: heuristics}
+  - {id: spectral, base: spectral}
+  - {id: line, base: line}
+  - {id: deepwalk, base: deepwalk}
+  - {id: node2vec_p1_q1, base: node2vec}
+  - {id: node2vec_selected, base: node2vec, select: {p: [0.25, 0.5, 1, 2, 4], q: [0.25, 0.5, 1, 2, 4]}}

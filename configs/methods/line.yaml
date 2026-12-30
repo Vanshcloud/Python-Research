@@ -1,0 +1,4 @@
+dim: 128                        # d/2 first-order + d/2 second-order, each L2-normalised, concatenated
+samples_per_order: 100000000    # class C, LOCKED by the validation-only H3 pilot (results/aggregated/pilot_line_budget_locked_budget.csv)
+negative: 5
+rho0: 0.025

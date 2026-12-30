@@ -1,0 +1,12 @@
+# Pipeline check of locked configurations (dimension sweep + locked robustness) using locks derived from `smoke`.
+name: smoke_locked
+kind: classification
+datasets: [ppi]
+seeds_n: 2
+train_fractions: [0.5]
+classification_overrides: {node_sets: [eligible]}
+perturbations:
+  - {kind: missing, levels: [0.0, 0.3]}
+methods:
+  - {id: node2vec_locked, base: node2vec, lock_from: smoke, dims: [16, 32], overrides: {walk: {num_walks: 2, walk_length: 20}}}
+  - {id: gcn_identity_locked, base: gcn, overrides: {features: identity, max_epochs: 150}, lock_from: smoke, lock_source: gcn_identity}

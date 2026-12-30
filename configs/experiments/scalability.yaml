@@ -1,0 +1,19 @@
+# E5 completed 2026-10-01; measurements are frozen. Reproduction runs must run alone on the machine.
+name: scalability
+avg_degree: 10
+threads: 8                      # same budget for both methods (walks: single-threaded numba for both)
+sizes: [10000, 50000, 100000, 250000, 500000, 1000000]
+repetitions: {default: 3, 500000: 1, 1000000: 1}   # 3 reps through 250k; 500k and 1M are single-run endpoints (no error bars)
+max_swap_growth_mb: 512         # stop the series if a run grows swap by more than this
+methods:
+  - {id: node2vec, base: node2vec}     # p = q = 1 via the second-order walker (timing does not depend on labels)
+  - {id: deepwalk, base: deepwalk}
+# Measurement quality control, fixed 2026-10-01 before any E5 timing (EXPERIMENT_PROTOCOL_FROZEN.md §15):
+order: counterbalanced          # method order reversed on odd reps (rep 0: node2vec first; rep 1: deepwalk first; ...)
+pause_seconds: 30               # uniform settle gap before every run
+require_sleep_prevention: true  # refuse to start unless launched under `caffeinate -dims`
+enforce_power: true             # a timed run is valid only if on AC power with the lid open before, throughout (10 s
+                                # sampler) and after it; otherwise it is invalid, discarded and rerun. The pre-run wait
+                                # cannot rule out AC loss during the settle pause: the one invalid attempt started on
+                                # battery (charger disconnected during the pause), was detected, discarded and rerun
+max_invalid_reruns: 2           # an attempt overlapping a system sleep (or leaving AC) is invalid and rerun, max twice

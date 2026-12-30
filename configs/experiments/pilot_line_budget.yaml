@@ -1,0 +1,18 @@
+# VALIDATION-ONLY pilot (test partitions are never fitted or scored).
+# Pre-declared rule (2026-09-30, before running): per dataset, lock the smallest budget B (samples per order)
+# such that no larger budget improves the mean validation Macro-F1 over 3 seeds (50% labels) by more than 0.005.
+# line_unnormalized_1e8 is a fidelity diagnostic (per-order L2 normalisation removed), not a candidate.
+name: pilot_line_budget
+kind: classification
+datasets: [blogcatalog, ppi]
+seeds_n: 3
+train_fractions: [0.5]
+classification_overrides: {node_sets: [eligible], validation_only: true}
+methods:
+  - {id: line_1e6, base: line, overrides: {samples_per_order: 1000000}}
+  - {id: line_3e6, base: line, overrides: {samples_per_order: 3000000}}
+  - {id: line_1e7, base: line, overrides: {samples_per_order: 10000000}}
+  - {id: line_3e7, base: line, overrides: {samples_per_order: 30000000}}
+  - {id: line_1e8, base: line, overrides: {samples_per_order: 100000000}}
+  - {id: line_3e8, base: line, overrides: {samples_per_order: 300000000}}
+  - {id: line_unnormalized_1e8, base: line, overrides: {samples_per_order: 100000000, normalize: false}}

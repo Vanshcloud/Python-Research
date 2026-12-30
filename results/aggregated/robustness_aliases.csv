@@ -1,0 +1,2 @@
+experiment,dataset,alias_method,canonical_method,config_signature,reason
+robustness,ppi,node2vec_locked,node2vec_p1_q1,d28a395921dc,identical resolved configuration (e.g. validation-selected p=q=1 equals the control)

@@ -1,0 +1,19 @@
+# E3: robustness on both datasets. Every method sees the same perturbed graph per (dataset, kind, level, seed),
+# the same clean-graph splits and the same protocol. Tuned methods are LOCKED on the clean graph (validation only);
+# nothing is re-tuned after corruption. Level 0 rows of M1, M2, M3-lock, M4, M5 must equal E1 bit-for-bit.
+# LINE budget: filled in from the H3 pilot lock (dataset_overrides) before the run.
+name: robustness
+kind: classification
+datasets: [blogcatalog, ppi]
+train_fractions: [0.5]
+classification_overrides: {node_sets: [eligible]}
+perturbations:
+  - {kind: missing, levels: [0.0, 0.1, 0.3, 0.5]}
+  - {kind: noisy, levels: [0.1, 0.3, 0.5]}
+methods:
+  - {id: deepwalk, base: deepwalk}
+  - {id: node2vec_p1_q1, base: node2vec}
+  - {id: node2vec_locked, base: node2vec, lock_from: classification_main}
+  - {id: line, base: line}
+  - {id: spectral, base: spectral}
+  - {id: gcn_identity_locked, base: gcn, overrides: {features: identity}, lock_from: classification_main, lock_source: gcn_identity}
